@@ -5,7 +5,7 @@ Problem:
 
 3. Now each BBN predicts the posterior distribution of the class's probability of being true.
 
-4. Each distributions X-axis contains probability values and Y-axis contains the likelihood of that probability being the true probability.
+4. Each distributions X-axis contains probability values and Y-axis contains the density of that probability being the true probability.
 
 Now our objective is to merge all 5 posterior distribution into one. How we can do that. One approach is Numerical Integration approach (Exact) and another approach is moment matching approach. 
 
@@ -38,6 +38,6 @@ Yes, absolutely. This surprises many people. The Y axis is probability density, 
 
 Option 3: Numerical Integration (Exact)
 
-Step1. Now for each probability on X-axis [0, 0.1.0.2,0.3,0.4.0.5,0.6,0.7,0.8,0.9,1] we will get one average likelihood for each probability from 5 BBN. 
- Here I will show a numerical example of estimating one probability's (say 0.1) average likelihood
+Step1. Now for each probability on X-axis [0, 0.1.0.2,0.3,0.4.0.5,0.6,0.7,0.8,0.9,1] we will get one average density for each probability from 5 BBN. 
+ Here I will show a numerical example of estimating one probability's (say 0.1) average density:
 <img width="1548" height="880" alt="image" src="https://github.com/user-attachments/assets/2af6db5f-c9e4-4595-b0df-9fc42d87c338" />
