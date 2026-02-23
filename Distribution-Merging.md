@@ -66,3 +66,6 @@ Step: Once we have area, we will calculate cumulative area
 <img width="1280" height="908" alt="image" src="https://github.com/user-attachments/assets/a988a06f-4c0c-445e-93af-54826ee0efce" />
 <img width="1264" height="870" alt="image" src="https://github.com/user-attachments/assets/072cf921-2f37-4ce2-8cab-3b713d43f496" />
 <img width="1250" height="340" alt="image" src="https://github.com/user-attachments/assets/30c776e2-44df-49b2-b6d9-87df533aa1bd" />
+
+<img width="1250" height="340" alt="image" src="https://github.com/user-attachments/assets/15029fd7-71db-4c79-8960-4f3c86a23adf" />
+<img width="1422" height="1102" alt="image" src="https://github.com/user-attachments/assets/8f1253b0-3d07-4d08-8933-b3cb2e35af61" />
