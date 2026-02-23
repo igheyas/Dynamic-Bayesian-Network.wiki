@@ -41,3 +41,13 @@ Option 3: Numerical Integration (Exact)
 Step1. Now for each probability on X-axis [0, 0.1.0.2,0.3,0.4.0.5,0.6,0.7,0.8,0.9,1] we will get one average density for each probability from 5 BBN. 
  Here I will show a numerical example of estimating one probability's (say 0.1) average density:
 <img width="1548" height="880" alt="image" src="https://github.com/user-attachments/assets/2af6db5f-c9e4-4595-b0df-9fc42d87c338" />
+
+<img width="1660" height="662" alt="image" src="https://github.com/user-attachments/assets/ea1481d5-0383-48bb-81eb-904415f25049" />
+
+<img width="1616" height="848" alt="image" src="https://github.com/user-attachments/assets/f522af63-fc26-4b90-a6b4-e96370a8f238" />
+<img width="1554" height="504" alt="image" src="https://github.com/user-attachments/assets/7f5ba349-f4fe-438f-86e9-ea87e27d8c56" />
+
+
+Step 2: Now let's assume that average PDF for each looks like the following (if it is different than what we calculated previous step--don't worry this is just an example]:
+
+<img width="1352" height="1048" alt="image" src="https://github.com/user-attachments/assets/be9b0677-835b-4609-bbe3-06a6bc4634e6" />
