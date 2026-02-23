@@ -56,3 +56,13 @@ Step 2: Now let's assume that average PDF for each looks like the following (if 
 Now we have calculate area between any two adjacent probabilities. The width of are between any two probabilities is 0.1. 
 <img width="1288" height="326" alt="image" src="https://github.com/user-attachments/assets/b5cf054d-3a60-4aba-9bec-dac9bba4e142" />
 <img width="1604" height="972" alt="image" src="https://github.com/user-attachments/assets/ebd00ee5-c2dc-4bf1-a949-937e3cd0d640" />
+
+We multiplied by width 0.1.
+
+
+Step: Once we have area, we will calculate cumulative area
+
+<img width="1110" height="954" alt="image" src="https://github.com/user-attachments/assets/0bcc83be-2ece-43e3-9df7-b4af9f94161f" />
+<img width="1280" height="908" alt="image" src="https://github.com/user-attachments/assets/a988a06f-4c0c-445e-93af-54826ee0efce" />
+<img width="1264" height="870" alt="image" src="https://github.com/user-attachments/assets/072cf921-2f37-4ce2-8cab-3b713d43f496" />
+<img width="1250" height="340" alt="image" src="https://github.com/user-attachments/assets/30c776e2-44df-49b2-b6d9-87df533aa1bd" />
