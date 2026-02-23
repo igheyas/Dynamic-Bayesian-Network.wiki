@@ -51,3 +51,8 @@ Step1. Now for each probability on X-axis [0, 0.1.0.2,0.3,0.4.0.5,0.6,0.7,0.8,0.
 Step 2: Now let's assume that average PDF for each looks like the following (if it is different than what we calculated previous step--don't worry this is just an example]:
 
 <img width="1352" height="1048" alt="image" src="https://github.com/user-attachments/assets/be9b0677-835b-4609-bbe3-06a6bc4634e6" />
+
+
+Now we have calculate area between any two adjacent probabilities. The width of are between any two probabilities is 0.1. 
+<img width="1288" height="326" alt="image" src="https://github.com/user-attachments/assets/b5cf054d-3a60-4aba-9bec-dac9bba4e142" />
+<img width="1604" height="972" alt="image" src="https://github.com/user-attachments/assets/ebd00ee5-c2dc-4bf1-a949-937e3cd0d640" />
