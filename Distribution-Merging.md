@@ -35,8 +35,17 @@ Your description is correct for the second case, which is a very common and impo
 
  First: Can Likelihood/Density be Greater Than 1?
 Yes, absolutely. This surprises many people. The Y axis is probability density, not probability itself. Density is not bounded by 1 — only probabilities are. The constraint is that the total area under the curve must equal 1, but the height at any single point can be any positive number. For example, a very narrow, sharp Gaussian can have a peak density of 5, 10, or even 100 — as long as the area underneath integrates to 1.
+# Option 1:
+<img width="1414" height="786" alt="image" src="https://github.com/user-attachments/assets/2b126154-be3c-4779-8ef2-521e913cbade" />
 
-Option 3: Numerical Integration (Exact)
+<img width="1348" height="326" alt="image" src="https://github.com/user-attachments/assets/3970005b-ac35-4a03-bbc2-dd57c4a754ee" />
+
+# Option2:
+
+<img width="1414" height="766" alt="image" src="https://github.com/user-attachments/assets/0bff7cf5-9b82-49ef-b01c-678faa198793" />
+
+
+# Option 3: Numerical Integration (Exact)
 
 Step1. Now for each probability on X-axis [0, 0.1.0.2,0.3,0.4.0.5,0.6,0.7,0.8,0.9,1] we will get one average density for each probability from 5 BBN. 
  Here I will show a numerical example of estimating one probability's (say 0.1) average density:
