@@ -4,3 +4,6 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 
 [Distribution Merging](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Distribution-Merging)
+
+
+[Distribution Merging with Dirichlet]()
