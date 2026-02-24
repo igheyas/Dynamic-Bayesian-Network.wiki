@@ -1,3 +1,7 @@
+# Teacher CH
+
+[DBN with Dirichlet]()
+
 # Teacher: CL
 
 <img width="1410" height="818" alt="image" src="https://github.com/user-attachments/assets/5f531b74-77d8-4e8a-86b0-6b6b7a2dc9ae" />
