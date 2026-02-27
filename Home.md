@@ -9,3 +9,5 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 
 [Distribution Merging with Dirichlet](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Distribution-Merging-with-Dirichlet)
+
+[Bayesian Statistics]()
