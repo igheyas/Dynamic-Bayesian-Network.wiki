@@ -1,0 +1,3 @@
+
+
+A Dynamic Bayesian Network (DBN) is an extension of a Bayesian Network that models how probabilistic relationships evolve over time. It represents variables as nodes and causal dependencies as directed edges, with temporal links connecting states across time steps. This allows us to update beliefs sequentially as new evidence arrives, making it particularly useful for reasoning under uncertainty in evolving situations, such as defence intelligence analysis.
