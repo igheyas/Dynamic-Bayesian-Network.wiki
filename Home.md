@@ -14,3 +14,5 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 
 [Bayesian Statistics-1](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/bayesianStatistic)
+
+[Bayes Concept-VIP](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Bayes-Concept%E2%80%90VIP)
