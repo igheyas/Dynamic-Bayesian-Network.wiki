@@ -66,3 +66,8 @@ print(loss)
 <img width="992" height="486" alt="image" src="https://github.com/user-attachments/assets/225cfcfb-7ee4-49fc-aa1d-401ed7630573" />
 <img width="1198" height="994" alt="image" src="https://github.com/user-attachments/assets/e8ac0319-23b8-414e-9a2e-d516ab95d454" />
 <img width="1340" height="868" alt="image" src="https://github.com/user-attachments/assets/34d8e909-603b-4db2-a32e-d6d1a7099168" />
+<img width="1896" height="898" alt="image" src="https://github.com/user-attachments/assets/5360fe2a-f5cb-4b0c-b7ee-ec6327b8eee5" />
+<img width="1544" height="1216" alt="image" src="https://github.com/user-attachments/assets/438e7272-0b9d-437c-be90-3807a5744313" />
+<img width="1502" height="784" alt="image" src="https://github.com/user-attachments/assets/e74b9793-8fb4-4bc1-80ae-97812e110704" />
+<img width="1416" height="1080" alt="image" src="https://github.com/user-attachments/assets/7cbde1a3-663a-40b0-93d3-fd2bcdf0fa2e" />
+<img width="1504" height="876" alt="image" src="https://github.com/user-attachments/assets/565cfea1-4f17-46c5-adb4-dc764251572c" />
