@@ -36,3 +36,33 @@
 <img width="1880" height="1146" alt="image" src="https://github.com/user-attachments/assets/4140fe66-a4ff-4659-b97e-ddaebf9c68e8" />
 <img width="1356" height="1032" alt="image" src="https://github.com/user-attachments/assets/94d28852-5ed6-4988-8e63-c854af9a51d3" />
 <img width="1534" height="1046" alt="image" src="https://github.com/user-attachments/assets/619787c0-8bf0-4a04-9e03-4e2d6f93def6" />
+<img width="1700" height="914" alt="image" src="https://github.com/user-attachments/assets/7dce573a-439d-4c55-9213-cd6dd55a3c89" />
+<img width="986" height="804" alt="image" src="https://github.com/user-attachments/assets/6ae1ef6b-dc0c-4abc-a2f4-e6521e7acf62" />
+<img width="1228" height="826" alt="image" src="https://github.com/user-attachments/assets/e994ddab-bb04-4669-8b5b-b9403a3f093a" />
+<img width="1194" height="792" alt="image" src="https://github.com/user-attachments/assets/0b1e6283-4971-4b10-8277-2c033ea2de40" />
+<img width="1362" height="918" alt="image" src="https://github.com/user-attachments/assets/b5efe82c-9ab1-4a91-8ff1-cc0c0a818ad8" />
+<img width="1198" height="670" alt="image" src="https://github.com/user-attachments/assets/2e301a58-5fd1-4523-83f0-472904e00daa" />
+
+# Python Example
+
+```python
+import numpy as np
+
+y_true = 1
+p_pred = 0.9
+
+loss = -np.log(p_pred)
+print(loss)
+```
+
+<img width="1096" height="1034" alt="image" src="https://github.com/user-attachments/assets/cbfde09c-6064-41b3-9b1c-e3fc53092b15" />
+
+<img width="1896" height="874" alt="image" src="https://github.com/user-attachments/assets/996746e4-eabd-480d-8e93-00df235459de" />
+<img width="1486" height="1184" alt="image" src="https://github.com/user-attachments/assets/430c5b53-5238-4223-b8c2-cb7909efe7c6" />
+<img width="1394" height="756" alt="image" src="https://github.com/user-attachments/assets/e3e9dd49-44c8-414b-a078-5b682d1e7893" />
+<img width="1382" height="1250" alt="image" src="https://github.com/user-attachments/assets/f95009e7-ff7a-46b5-8286-a10d04a23363" />
+<img width="1204" height="626" alt="image" src="https://github.com/user-attachments/assets/1c0d44dc-ca39-4b5f-870c-09756b65ef82" />
+<img width="1522" height="582" alt="image" src="https://github.com/user-attachments/assets/f50ef9fd-37f7-4d04-9799-6377c26ef51d" />
+<img width="992" height="486" alt="image" src="https://github.com/user-attachments/assets/225cfcfb-7ee4-49fc-aa1d-401ed7630573" />
+<img width="1198" height="994" alt="image" src="https://github.com/user-attachments/assets/e8ac0319-23b8-414e-9a2e-d516ab95d454" />
+<img width="1340" height="868" alt="image" src="https://github.com/user-attachments/assets/34d8e909-603b-4db2-a32e-d6d1a7099168" />
