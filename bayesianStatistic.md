@@ -82,3 +82,17 @@ print(loss)
 <img width="1346" height="876" alt="image" src="https://github.com/user-attachments/assets/4642bc43-0836-4a36-8695-0a2667f53124" />
 <img width="1282" height="556" alt="image" src="https://github.com/user-attachments/assets/8889b2bb-6d8d-455d-bd69-a2812d25206c" />
 <img width="1340" height="902" alt="image" src="https://github.com/user-attachments/assets/2998c58c-e51f-49e4-9aef-ede0d6412770" />
+
+<img width="1226" height="1018" alt="image" src="https://github.com/user-attachments/assets/6967ae29-2ee7-484a-a1fa-acb4d683b200" />
+<img width="1470" height="1120" alt="image" src="https://github.com/user-attachments/assets/6e9e4525-651e-4aba-bfa1-bfe1b85c1c38" />
+<img width="1290" height="986" alt="image" src="https://github.com/user-attachments/assets/26aeeb04-45f6-4ae7-8767-cbe63c30b17d" />
+<img width="874" height="630" alt="image" src="https://github.com/user-attachments/assets/bd3c6a53-e526-4b69-9733-714ef27ec020" />
+<img width="1414" height="1140" alt="image" src="https://github.com/user-attachments/assets/e83aa5dd-b4a0-4ffa-836c-9fbbc62df9a8" />
+
+<img width="2004" height="908" alt="image" src="https://github.com/user-attachments/assets/a809c66a-7197-4984-b359-941a74d8967b" />
+
+<img width="1132" height="934" alt="image" src="https://github.com/user-attachments/assets/01f36575-0b60-4640-b4f5-e39a75c24c83" />
+<img width="1398" height="1126" alt="image" src="https://github.com/user-attachments/assets/ede692d5-41e7-4b19-ae17-0a58419dd2ff" />
+<img width="1432" height="1236" alt="image" src="https://github.com/user-attachments/assets/26a05599-6aaa-4e39-ab71-396ebbf98ff5" />
+<img width="1440" height="1000" alt="image" src="https://github.com/user-attachments/assets/1e8355ff-3831-484e-af2f-59cd4a480f85" />
+
