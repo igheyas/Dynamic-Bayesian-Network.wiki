@@ -4,11 +4,14 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 [Dirichlet distribution](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Dirichlet-Distribution)
 
+[Dirichlet distribution_VIP]()
 
 [Distribution Merging](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Distribution-Merging)
 
 
 [Distribution Merging with Dirichlet](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Distribution-Merging-with-Dirichlet)
+
+
 
 [Bayesian Statistics](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Bayesian-Statistics)
 
