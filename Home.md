@@ -25,3 +25,5 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 [Junction Tree and Backward-Forward Pass in DBN](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/junction-TRee-Backward-Forward-Pass-DBN)
 
 [Conjugate Prior](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Conjugate-Prior)
+
+[Hamiltonian MCMC](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Hamiltonian-MCMC)
