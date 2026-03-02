@@ -27,3 +27,5 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 [Conjugate Prior](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Conjugate-Prior)
 
 [Hamiltonian MCMC](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Hamiltonian-MCMC)
+
+[Hamiltonian MCMC1](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Hamiltonian-MCMC1)
