@@ -17,7 +17,7 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 [Bayesian Statistics](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Bayesian-Statistics)
 
-[Gibbs Sampling](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Gibbs-Sampling)
+
 
 
 [Bayesian Statistics-1](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/bayesianStatistic)
@@ -31,3 +31,6 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 [Hamiltonian MCMC](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Hamiltonian-MCMC)
 
 [Hamiltonian MCMC1](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Hamiltonian-MCMC1)
+
+
+[Gibbs Sampling](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Gibbs-Sampling)
