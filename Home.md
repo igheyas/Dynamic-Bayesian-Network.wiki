@@ -38,4 +38,4 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 [Gibbs Sampling](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Gibbs-Sampling)
 
-[Metropolis-Hastings Algorithm]()
+[Metropolis-Hastings Algorithm](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Metropolis-Hastings-Algorithm)
