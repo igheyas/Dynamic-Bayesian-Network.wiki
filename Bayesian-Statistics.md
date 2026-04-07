@@ -185,3 +185,6 @@ If you'd like, I can next explain how conjugacy changes when you move to ensembl
 <img width="1336" height="136" alt="image" src="https://github.com/user-attachments/assets/2da7c2b1-f174-458c-be03-2dea121e63fd" />
 <img width="1932" height="888" alt="image" src="https://github.com/user-attachments/assets/1640ff33-5bbc-449d-82c5-baf168ba6fdb" />
 <img width="1592" height="540" alt="image" src="https://github.com/user-attachments/assets/0c06472b-1531-4bf5-b568-570bccfe881a" />
+<img width="1672" height="650" alt="image" src="https://github.com/user-attachments/assets/f957c4f7-ecbc-422f-be5f-fa9af47fedd3" />
+<img width="1508" height="546" alt="image" src="https://github.com/user-attachments/assets/38c7dc06-0fc9-4108-acf0-941711c28e99" />
+<img width="1852" height="934" alt="image" src="https://github.com/user-attachments/assets/f63b787f-765d-4e71-96cb-b264d022121e" />
