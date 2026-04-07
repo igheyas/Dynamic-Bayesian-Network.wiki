@@ -175,3 +175,13 @@ You can add:
 “Conjugacy is particularly useful in defence settings where we need computational efficiency and interpretable updates. In my credibility layer, I use the Beta–Binomial conjugate structure to model trust probabilities cleanly.”
 
 If you'd like, I can next explain how conjugacy changes when you move to ensembles and mixture distributions — that could be the next level they test.
+
+
+<img width="1622" height="816" alt="image" src="https://github.com/user-attachments/assets/cdb11882-f825-42e7-871e-c66d7393e0c0" />
+
+<img width="1476" height="516" alt="image" src="https://github.com/user-attachments/assets/0dc643d3-54ff-4f7d-b0fb-09db88fc50b7" />
+<img width="1564" height="792" alt="image" src="https://github.com/user-attachments/assets/f10628e8-1b76-4a8d-b418-ffea31001d16" />
+<img width="1586" height="844" alt="image" src="https://github.com/user-attachments/assets/f8769a5f-756c-4d7d-a47e-677f7cdd59f3" />
+<img width="1336" height="136" alt="image" src="https://github.com/user-attachments/assets/2da7c2b1-f174-458c-be03-2dea121e63fd" />
+<img width="1932" height="888" alt="image" src="https://github.com/user-attachments/assets/1640ff33-5bbc-449d-82c5-baf168ba6fdb" />
+<img width="1592" height="540" alt="image" src="https://github.com/user-attachments/assets/0c06472b-1531-4bf5-b568-570bccfe881a" />
