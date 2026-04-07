@@ -5,7 +5,7 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 [My Beta Algo](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/beta-distribution)
 
-[My Beta Algo--confidence Interval or Credible Interval](<img width="1980" height="1050" alt="image" src="https://github.com/user-attachments/assets/0b6061ce-421c-4125-83c3-002f83fd6524" />)
+[My Beta Algo--confidence Interval or Credible Interval]()
 
 [Dynamic Bayesian Network](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Dynamic-Bayesian-Network)
 
