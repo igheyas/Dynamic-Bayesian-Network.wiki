@@ -41,3 +41,5 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 [Metropolis-Hastings Algorithm](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Metropolis-Hastings-Algorithm)
 
 [Numerical Integration](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Numerical-Integration)
+
+[Variational Inference]()
