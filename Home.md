@@ -5,6 +5,8 @@ Welcome to the Dynamic-Bayesian-Network wiki!
 
 [My Beta Algo](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/beta-distribution)
 
+[My Beta Algo--confidence Interval or Credible Interval]()
+
 [Dynamic Bayesian Network](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Dynamic-Bayesian-Network)
 
 [Dirichlet distribution](https://github.com/igheyas/Dynamic-Bayesian-Network/wiki/Dirichlet-Distribution)
