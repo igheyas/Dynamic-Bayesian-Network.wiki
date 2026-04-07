@@ -11,3 +11,26 @@
 <img width="1746" height="678" alt="image" src="https://github.com/user-attachments/assets/29ec8b58-4e8f-462f-932f-dbacedf4c5cc" />
 <img width="1372" height="820" alt="image" src="https://github.com/user-attachments/assets/ba5c8d61-5fa9-4d78-aba4-e5fe4ed5c05a" />
 <img width="1562" height="748" alt="image" src="https://github.com/user-attachments/assets/8ec30061-e3ba-4366-a998-d348a51290ea" />
+
+
+# Simple Explanation
+
+## Teacher G
+<img width="1618" height="952" alt="image" src="https://github.com/user-attachments/assets/b89d67aa-5ba3-4a18-ac57-6306de96dccc" />
+<img width="1582" height="708" alt="image" src="https://github.com/user-attachments/assets/faafe0b6-200b-47f9-80a1-ba8bf4797c7a" />
+<img width="1472" height="612" alt="image" src="https://github.com/user-attachments/assets/0fd28af8-8238-4949-bc4b-b671e76ecbf7" />
+<img width="1564" height="750" alt="image" src="https://github.com/user-attachments/assets/1592457e-41a5-45d8-abcc-89d17b1867b8" />
+<img width="1848" height="920" alt="image" src="https://github.com/user-attachments/assets/04ac6708-40e0-4203-9d95-02e44d41a045" />
+<img width="1578" height="686" alt="image" src="https://github.com/user-attachments/assets/a3fa0ddd-9af2-473f-94ca-1a62ba4501bd" />
+<img width="1698" height="708" alt="image" src="https://github.com/user-attachments/assets/c8141382-cc2f-40b1-8623-23e2bd838336" />
+<img width="1718" height="596" alt="image" src="https://github.com/user-attachments/assets/0ffd4b6d-d15a-464d-afec-ecdfbf5de5d4" />
+<img width="1676" height="430" alt="image" src="https://github.com/user-attachments/assets/6dbaf2d9-a006-413c-9931-2528c6edef44" />
+<img width="1794" height="750" alt="image" src="https://github.com/user-attachments/assets/479dc21b-4fae-4fb3-b71c-e2c46a8893c0" />
+<img width="1490" height="472" alt="image" src="https://github.com/user-attachments/assets/c906a1f5-6e29-4308-9245-420e66c2a822" />
+<img width="1662" height="714" alt="image" src="https://github.com/user-attachments/assets/bea0a0fa-5654-42d5-aa76-497bc866dcc2" />
+<img width="1778" height="730" alt="image" src="https://github.com/user-attachments/assets/2426e837-3619-48c6-be52-b263a270cedd" />
+<img width="1782" height="514" alt="image" src="https://github.com/user-attachments/assets/b4781d18-bb38-4398-9b01-05d27bddb8c1" />
+
+## Tacher CH
+<img width="1836" height="1106" alt="image" src="https://github.com/user-attachments/assets/752cd378-1f1d-40f2-85bc-450a96ee5ce7" />
+<img width="1548" height="960" alt="image" src="https://github.com/user-attachments/assets/1d8a4e08-6a27-490f-9d4d-66a2532f946d" />
